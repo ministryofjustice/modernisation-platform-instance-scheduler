@@ -10,8 +10,6 @@
 .terraform
 .terraform.lock.hcl
 .terraform/
-.tfsec/
-.tfsec/*
 .vscode
 coverage/
 env/
