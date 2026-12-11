@@ -10,7 +10,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/sts v1.54.0
 	github.com/aws/smithy-go v1.28.13
 	github.com/stretchr/testify v1.12.1
-	github.com/tidwall/gjson v1.20.7
+	github.com/tidwall/gjson v1.21.0
 )
 
 require (
